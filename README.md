@@ -12,6 +12,22 @@ An end-to-end machine learning regression project built by **Arif Miah**. It est
 - Single and CSV batch estimates, input validation, optional API key, evaluation visualizations and downloadable results.
 - No raw data or VINs are shipped with this repository.
 
+
+
+
+## 🌐 Live Application
+
+| Service | Live URL |
+|---|---|
+| Interactive Dashboard | [Launch Application](https://intelligent-vehicle-valuation-system-ai.streamlit.app/) |
+| FastAPI Backend | [Open API](https://intelligent-vehicle-valuation-system.onrender.com/) |
+| Swagger Documentation | [API Docs](https://intelligent-vehicle-valuation-system.onrender.com/docs) |
+| API Health Check | [Check Status](https://intelligent-vehicle-valuation-system.onrender.com/health) |
+| Source Code | [GitHub Repository](https://github.com/arif-miah-ai/intelligent-vehicle-valuation-system) |
+
+> The API is hosted on Render's free instance.
+> Initial requests may experience a cold-start delay.
+
 ## Measured results
 
 | Metric | Independent test result |
@@ -198,7 +214,7 @@ The original training notebook lives in notebooks/. Run it on Kaggle with the da
 
 ## Developer
 
-- Arif Miah — AI/ML Engineering portfolio
+- Arif Miah — AI/ML Engineering 
 - [GitHub](https://github.com/arif-miah-ai)
 - [LinkedIn](https://www.linkedin.com/in/arif-miahai/)
 - [Kaggle](https://www.kaggle.com/miadul)
