@@ -1,0 +1,6 @@
+# Streamlit Cloud installs this file; model inference runs on API.
+streamlit==1.69.0
+requests==2.34.2
+pandas==2.3.3
+
+plotly==6.9.0

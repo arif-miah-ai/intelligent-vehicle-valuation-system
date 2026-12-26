@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: autovalue-ai-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: AUTOVALUE_API_KEY
+        sync: false

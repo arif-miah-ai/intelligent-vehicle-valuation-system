@@ -1,0 +1,22 @@
+{
+  "selected_model": "LightGBM",
+  "test_rows": 25886,
+  "regression_metrics": {
+    "mae": 3274.5832629371275,
+    "mse": 31119909.131156977,
+    "rmse": 5578.522127871949,
+    "r2": 0.7837918696819325,
+    "mape_pct": 35.225472678744744,
+    "median_abs_error": 1932.2901180033323,
+    "mae_improvement_vs_baseline_pct": 60.29074963748703,
+    "negative_prediction_count": 3
+  },
+  "baseline_metrics": {
+    "mae": 8246.399096036468,
+    "mse": 155931906.91389167,
+    "rmse": 12487.26979423011,
+    "r2": -0.08334975878928774,
+    "mape_pct": 86.96917881684898,
+    "median_abs_error": 5900.0
+  }
+}

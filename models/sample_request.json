@@ -1,0 +1,16 @@
+{
+  "year": 2014,
+  "odometer": 119083,
+  "manufacturer": "ford",
+  "model": "f-150",
+  "condition": "excellent",
+  "cylinders": "4 cylinders",
+  "fuel": "gas",
+  "title_status": "clean",
+  "transmission": "automatic",
+  "drive": "4wd",
+  "size": null,
+  "type": "suv",
+  "paint_color": "white",
+  "state": "ca"
+}

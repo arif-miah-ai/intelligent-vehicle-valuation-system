@@ -1,0 +1,12 @@
+.git
+.github
+.venv
+.env
+.env.*
+**/__pycache__
+data
+notebooks
+tests
+results
+.streamlit
+app.py

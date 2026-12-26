@@ -1,0 +1,17 @@
+,dtype,missing_count,missing_pct,unique
+price,object,0,0.0,15574
+year,float64,26,0.01,114
+manufacturer,object,10792,3.65,42
+model,object,3359,1.14,27958
+condition,object,135490,45.86,6
+cylinders,object,80167,27.13,8
+fuel,object,1131,0.38,5
+odometer,float64,4036,1.37,83749
+title_status,object,6816,2.31,6
+transmission,object,1556,0.53,3
+VIN,object,121119,40.99,90093
+drive,object,70375,23.82,3
+size,float64,295451,100.0,0
+type,object,15809,5.35,13
+paint_color,object,74718,25.29,12
+state,object,0,0.0,51

@@ -1,0 +1,4 @@
+year,odometer,manufacturer,model,condition,cylinders,fuel,title_status,transmission,drive,size,type,paint_color,state
+2014,119083,ford,f-150,excellent,4 cylinders,gas,clean,automatic,4wd,,suv,white,ca
+2017,85000,toyota,camry,good,4 cylinders,gas,clean,automatic,fwd,,sedan,silver,tx
+2016,90000,honda,civic,good,4 cylinders,gas,clean,automatic,fwd,,sedan,black,fl

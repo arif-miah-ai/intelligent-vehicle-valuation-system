@@ -1,0 +1,6 @@
+{
+  "predicted_price_usd": 8201.362409525753,
+  "model": "LightGBM",
+  "reload_match": true,
+  "unknown_missing_input_test": "passed"
+}

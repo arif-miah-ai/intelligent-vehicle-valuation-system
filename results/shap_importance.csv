@@ -1,0 +1,312 @@
+feature,mean_abs_shap
+num__year,3957.1384207104356
+num__odometer,2729.112914490227
+cat__fuel_diesel,1774.5903939765587
+cat__cylinders_4 cylinders,959.7967284832818
+cat__cylinders_8 cylinders,903.1020080775224
+cat__drive_4wd,820.0197591873715
+cat__type_truck,651.1180514913299
+cat__manufacturer_toyota,595.863662917962
+cat__type_pickup,443.330839333666
+cat__condition_good,418.0014561339512
+cat__type_sedan,381.0458469391393
+cat__model_infrequent_sklearn,286.6983425873362
+cat__condition___missing__,275.2180711719975
+cat__drive_fwd,239.41436329852434
+cat__fuel_gas,227.96037073727985
+cat__manufacturer_nissan,194.5396687833176
+cat__type_suv,188.8700965173331
+cat__manufacturer_honda,159.44047646458517
+cat__condition_fair,150.520658888404
+cat__manufacturer_lexus,139.9964243918284
+cat__transmission_automatic,139.80554948819446
+cat__manufacturer___missing__,137.7779488831158
+cat__state_fl,131.63984432880682
+cat__title_status_clean,119.84882218330785
+cat__type_coupe,116.40182024307342
+cat__transmission_manual,110.23946588122537
+cat__cylinders_6 cylinders,107.2459190496481
+cat__type_van,106.31444933407003
+cat__title_status_rebuilt,101.36176718707183
+cat__manufacturer_ford,100.25513530661077
+cat__state_ny,98.37545921112607
+cat__manufacturer_mercedes-benz,96.4011703565061
+cat__state_wa,96.14494379159403
+cat__type_convertible,94.19302303440043
+cat__manufacturer_porsche,94.12133020506404
+cat__manufacturer_chevrolet,88.90659362382327
+cat__cylinders___missing__,80.27042910009094
+cat__drive_rwd,76.63609648501324
+cat__manufacturer_hyundai,73.26002309097193
+cat__type_mini-van,70.76879768540938
+cat__type_hatchback,68.11373319614881
+cat__manufacturer_dodge,67.8961444262307
+cat__manufacturer_kia,65.2254618869193
+cat__manufacturer_ram,64.96803765222676
+cat__condition_excellent,64.07349054492215
+cat__title_status_salvage,62.34642339095989
+cat__state_nj,62.30818161603781
+cat__type_other,59.778576878729815
+cat__cylinders_10 cylinders,57.514367223175114
+cat__model_corvette,55.77736977875465
+cat__state_ca,53.825300784136196
+cat__paint_color___missing__,52.80238968121284
+cat__paint_color_black,51.373975200721816
+cat__drive___missing__,50.25745579875277
+cat__paint_color_white,48.13078926589891
+cat__title_status___missing__,44.278290134852085
+cat__condition_like new,41.13867951704676
+cat__manufacturer_bmw,40.96734294624794
+cat__state_oh,40.10124680641528
+cat__fuel_other,38.901791061054816
+cat__cylinders_3 cylinders,36.30886763004315
+cat__state_co,36.07433754601338
+cat__manufacturer_gmc,35.30730082059556
+cat__manufacturer_tesla,34.77111575439491
+cat__manufacturer_volkswagen,34.44682913099355
+cat__state_or,34.39888170202729
+cat__model_wrangler,33.445967989323364
+cat__manufacturer_jeep,32.834027665063815
+cat__state_il,32.24274357377766
+cat__manufacturer_acura,31.80772265504894
+cat__state_tx,31.540014574385285
+cat__model_escape,30.512684164253884
+cat__manufacturer_chrysler,30.441048851160417
+cat__state_az,28.534866957149735
+cat__model_1500,26.870807662547733
+cat__paint_color_red,25.758811812074164
+cat__state_pa,24.8033083485851
+cat__type___missing__,24.138164547631053
+cat__state_dc,22.761806064816156
+cat__model_4runner,22.094706076198385
+cat__state_nm,20.750209151733902
+cat__cylinders_other,20.235013388392883
+cat__manufacturer_rover,19.90405944449464
+cat__state_ma,19.13816948706326
+cat__model_wrangler unlimited,18.230419155453724
+cat__condition_salvage,17.041330432579883
+cat__state_md,16.5843307928585
+cat__model_silverado 2500hd,16.226276928291103
+cat__manufacturer_infiniti,16.177310947076432
+cat__paint_color_blue,16.063502106669507
+cat__manufacturer_cadillac,15.925348590412145
+cat__model___missing__,15.647236029602078
+cat__type_wagon,15.414351665702746
+cat__paint_color_custom,15.04741846039416
+cat__state_mi,14.908209203443862
+cat__fuel_electric,14.350348749027694
+cat__manufacturer_audi,14.314139142159451
+cat__state_mt,14.24836828571471
+cat__paint_color_purple,13.969583336509038
+cat__manufacturer_buick,13.482930872890217
+cat__title_status_lien,13.332401203859154
+cat__state_id,12.782669769528933
+cat__manufacturer_mitsubishi,12.33120166087893
+cat__cylinders_5 cylinders,12.294831810216577
+cat__model_2500,11.787134150743237
+cat__state_ct,11.7661036717075
+cat__manufacturer_subaru,11.51252334256988
+cat__cylinders_12 cylinders,11.180568112209892
+cat__title_status_parts only,11.038071412576933
+cat__manufacturer_mini,10.684463437128548
+cat__state_ga,10.630119248501677
+cat__model_3500,10.267840909475256
+cat__model_f-350,10.10904678931786
+cat__state_mn,10.01524268707188
+cat__model_patriot,9.938920512798045
+cat__model_tahoe,9.817505238386566
+cat__type_bus,9.616299201962779
+cat__paint_color_orange,9.426791240373854
+cat__model_cherokee,8.934508466169266
+cat__model_corolla,8.889241360628624
+cat__state_nc,7.966629786756863
+cat__state_ak,7.965214813024241
+cat__model_escape se,7.941177289881556
+cat__state_wi,7.674285068856928
+cat__model_f-250,7.619265982938145
+cat__model_versa,7.562775320611081
+cat__model_sprinter 2500,7.367675558507968
+cat__manufacturer_jaguar,7.290675244277203
+cat__state_sd,7.238078104858747
+cat__type_offroad,6.7735612690030065
+cat__model_terrain,6.723621860465766
+cat__paint_color_green,6.663726781014756
+cat__state_ne,6.587113368312828
+cat__state_ia,6.1957104034468
+cat__paint_color_brown,6.068639750771064
+cat__transmission_other,5.92713414337388
+cat__state_tn,5.92160918066767
+cat__model_tacoma double cab,5.44177536658335
+cat__state_va,5.280835398780868
+cat__state_ok,5.078775804242452
+cat__model_equinox,4.913755074372213
+cat__paint_color_silver,4.8359118012795825
+cat__model_escalade,4.783360079956061
+cat__model_f-150,4.766194570777957
+cat__state_hi,4.763869652182263
+cat__state_ut,4.7623186516737475
+cat__model_suburban,4.665850883925318
+cat__paint_color_yellow,4.599615728064696
+cat__model_grand caravan,4.406043612723982
+cat__model_wrangler unlimited sahara,4.394495852377662
+cat__model_encore,4.386351176799283
+cat__model_sentra,4.333400213696364
+cat__model_sienna,4.301023201159631
+cat__model_tacoma,4.083721219003405
+cat__model_silverado,4.045943481873177
+cat__model_compass,3.9075936972559298
+cat__state_nv,3.829701884223145
+cat__model_traverse,3.7787380715251064
+cat__manufacturer_fiat,3.6737422992412077
+cat__model_wrangler sport,3.672643963647632
+cat__manufacturer_aston-martin,3.6417485022248766
+cat__manufacturer_mazda,3.563407386574143
+cat__model_s-class,3.4451338607355244
+cat__model_elantra,3.42515621279217
+cat__state_mo,3.396709609980988
+cat__model_edge,3.375136017627318
+cat__model_f250,3.298668458502015
+cat__model_fusion,3.294475786394115
+cat__fuel_hybrid,3.2786696831479407
+cat__model_forester,3.268847492946224
+cat__model_mustang,3.2370958114373583
+cat__fuel___missing__,3.236943689958262
+cat__model_highlander,3.1576394338593174
+cat__model_yukon,3.154689002239979
+cat__model_explorer,3.0505786852001218
+cat__model_rav4,3.0433989189863966
+cat__state_ar,2.9813681714529827
+cat__model_f150 supercrew cab,2.9508709313711523
+cat__manufacturer_volvo,2.892753894270262
+cat__model_silverado 2500,2.831860875474522
+cat__model_acadia,2.7271984527198057
+cat__model_f150,2.6629607794509993
+cat__model_challenger,2.63339011043636
+cat__model_cx-5,2.5741825422084843
+cat__model_wrx,2.5613614406958956
+cat__state_nd,2.5238215692582786
+cat__model_renegade,2.396056369964088
+cat__model_journey,2.2972499531967516
+cat__model_focus,2.274768400663758
+cat__state_al,2.2233649935015043
+cat__model_tundra,2.2228218898472445
+cat__manufacturer_lincoln,2.221017511259205
+cat__title_status_missing,2.123403452390919
+cat__model_expedition,2.1152607567425115
+cat__state_nh,2.1017589677767456
+cat__model_cr-v,2.0423917661798017
+cat__model_xc90,2.0166515590242144
+cat__model_civic,1.9745410315222598
+cat__model_focus se,1.952529872132414
+cat__model_pathfinder,1.9369310747198176
+cat__paint_color_grey,1.9134894979093326
+cat__model_yukon denali,1.821348328505642
+cat__model_corolla le,1.7779569186592987
+cat__model_charger,1.7171465852617382
+cat__condition_new,1.6408649627000307
+cat__manufacturer_saturn,1.5908723829774827
+cat__manufacturer_mercury,1.586544249739781
+cat__model_odyssey,1.5331456938012389
+cat__state_vt,1.5064007087063787
+cat__model_colorado,1.4935797711340897
+cat__state_ri,1.4902602919975954
+cat__model_q5,1.4749938504093871
+cat__state_wy,1.4679346030655795
+cat__model_3 series,1.4215125885198328
+cat__model_transit,1.4167744142994116
+cat__model_f350 super duty,1.3826201587776215
+cat__state_sc,1.3418006804526934
+cat__model_camaro,1.2560337445064478
+cat__model_camry,1.210760654970667
+cat__state_ks,1.170512468293879
+cat__model_c-class,1.1662763852833258
+cat__model_mdx,1.1538997335832426
+cat__model_equinox lt,1.1511531778586561
+cat__model_f-250 super duty - single rear wheel,1.141790676313747
+cat__model_cr-v ex-l,1.1061993157254806
+cat__state_me,1.0624627129976911
+cat__model_grand cherokee laredo,1.059340336948323
+cat__model_tiguan,1.0588100468475332
+cat__model_malibu,1.0257574787098824
+cat__state_in,1.016759182344051
+cat__model_silverado 1500,1.0021555573942451
+cat__model_accent,1.000666320083945
+cat__manufacturer_harley-davidson,1.0003248853350906
+cat__model_sienna le,0.9536513633991208
+cat__model_durango,0.9314448093331137
+cat__state_de,0.8676754080105055
+cat__model_cruze,0.8441747476956566
+cat__model_impreza,0.7855405177182491
+cat__model_sierra 1500,0.7334936080593762
+cat__transmission___missing__,0.6646495411321647
+cat__model_express 2500 cargo,0.652704084633368
+cat__model_qx60,0.6136570154273334
+cat__model_x3,0.6074127712689669
+cat__model_x5,0.5681261925343165
+cat__model_forte,0.5195688305084462
+cat__model_maxima,0.46366322468904714
+cat__model_jetta,0.41887594297076236
+cat__state_la,0.3688833612590986
+cat__manufacturer_pontiac,0.35633855272636594
+cat__model_sierra,0.3271256352354655
+cat__model_grand caravan sxt,0.30713788952338816
+cat__model_fusion se,0.3043594301156936
+cat__model_pacifica,0.2838876657961069
+cat__model_civic lx,0.26164233400849635
+cat__model_edge sel,0.25981141822931564
+cat__model_legacy,0.22970642143434933
+cat__manufacturer_alfa-romeo,0.19868246353768537
+cat__model_e-350 econoline,0.1905545662574406
+cat__model_328i,0.14983285785854814
+cat__model_ranger,0.13704476687155304
+cat__model_e-class,0.13620024909494163
+cat__model_300,0.13389701409531793
+cat__model_xv crosstrek,0.1294281676348469
+cat__model_sport,0.10310572795514422
+cat__model_accord,0.09528409932799187
+cat__model_model 3,0.08612428484033907
+cat__model_rdx,0.08135328080053877
+cat__model_sorento,0.07115949149944818
+cat__model_express,0.061527439210141185
+cat__model_explorer xlt,0.056021702876190085
+cat__model_soul,0.05570585905982018
+cat__model_pilot,0.04714050835515913
+cat__state_ms,0.033266702154743664
+cat__model_frontier,0.0264702840851616
+cat__model_rogue,0.02391456686839116
+cat__model_rx 350,0.023413465132489257
+cat__model_grand cherokee limited,0.007921897568424117
+cat__manufacturer_ferrari,0.0
+cat__model_f250 super duty,0.0
+cat__model_sonata,0.0
+cat__model_silverado 1500 lt,0.0
+cat__model_q7,0.0
+cat__model_santa fe,0.0
+cat__model_prius,0.0
+cat__model_murano,0.0
+cat__model_outback,0.0
+cat__model_passat,0.0
+cat__model_optima,0.0
+cat__model_grand cherokee,0.0
+cat__model_impala,0.0
+cat__model_malibu lt,0.0
+cat__manufacturer_datsun,0.0
+cat__model_enclave,0.0
+cat__model_es 350,0.0
+cat__model_tucson,0.0
+cat__model_camry le,0.0
+cat__model_altima,0.0
+cat__model_a4,0.0
+cat__model_accord lx,0.0
+cat__model_tundra sr5,0.0
+cat__model_xc60,0.0
+cat__model_crosstrek,0.0
+cat__model_crv,0.0
+cat__model_tl,0.0
+cat__model_titan,0.0
+cat__manufacturer_infrequent_sklearn,0.0
+cat__size___missing__,0.0
+cat__model_civic ex,0.0
+cat__manufacturer_land rover,0.0
+cat__state_ky,0.0
+cat__state_wv,0.0

@@ -1,0 +1,89 @@
+{
+  "project": "AutoValue AI",
+  "developer": "Arif Miah",
+  "version": "1.0.0",
+  "run_id": "20261225T022142749930Z",
+  "model": "LightGBM",
+  "dataset": "https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data",
+  "source_csv": "vehicles.csv",
+  "target": "price",
+  "currency": "USD",
+  "target_semantics": "historical used-vehicle listing asking price, not realized sale price",
+  "seed": 42,
+  "python_version": "3.13.18",
+  "dependencies": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.10"
+  },
+  "training_rows": 145952,
+  "cv_rows": 45000,
+  "test_rows": 25886,
+  "split": [
+    {
+      "split": "train",
+      "rows": 120374,
+      "groups": 106278
+    },
+    {
+      "split": "validation",
+      "rows": 25578,
+      "groups": 22774
+    },
+    {
+      "split": "test",
+      "rows": 25886,
+      "groups": 22775
+    }
+  ],
+  "test_metrics": {
+    "mae": 3274.5832629371275,
+    "mse": 31119909.131156977,
+    "rmse": 5578.522127871949,
+    "r2": 0.7837918696819325,
+    "mape_pct": 35.225472678744744,
+    "median_abs_error": 1932.2901180033323,
+    "mae_improvement_vs_baseline_pct": 60.29074963748703,
+    "negative_prediction_count": 3
+  },
+  "model_parameters": {
+    "boosting_type": "gbdt",
+    "class_weight": "None",
+    "colsample_bytree": "1.0",
+    "importance_type": "split",
+    "learning_rate": "0.03",
+    "max_depth": "-1",
+    "min_child_samples": "15",
+    "min_child_weight": "0.001",
+    "min_split_gain": "0.0",
+    "n_estimators": "600",
+    "n_jobs": "4",
+    "num_leaves": "127",
+    "objective": "regression",
+    "random_state": "42",
+    "reg_alpha": "0.0",
+    "reg_lambda": "0",
+    "subsample": "1.0",
+    "subsample_for_bin": "200000",
+    "subsample_freq": "0",
+    "verbosity": "-1"
+  },
+  "optional_libraries_skipped": [],
+  "candidate_failures": {
+    "CatBoost": "RuntimeError: Cannot clone object CatBoostRegressor(allow_writing_files=False, cat_features=['manufacturer', 'model', 'condition', 'cylinders', 'fuel', 'title_status', 'transmission', 'drive', 'size', 'type', 'paint_color', 'state'], depth=7, iterations=400, learning_rate=0.08, loss_function='MAE', random_seed=42, thread_count=4, verbose=False), as the constructor either does not set or modifies parameter cat_features"
+  },
+  "shap_status": "generated",
+  "fast_mode": false,
+  "limitations": [
+    "Historical US listing data; not current market price or sale price.",
+    "Restricted vehicle and asking-price scope; may miss rare makes and regional shifts.",
+    "Group holdout reduces leakage but is not a chronological or external validation.",
+    "Predictions are point estimates, not calibrated uncertainty intervals.",
+    "Training filters and potential sampling/selection biases limit generalization."
+  ]
+}
